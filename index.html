@@ -1,0 +1,1766 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="" />
+        <meta name="author" content="" />
+        <title> متجر المنتجات</title>
+        <!-- Favicon-->
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <!-- Bootstrap icons-->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css">
+        <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900;1000&display=swap" rel="stylesheet">
+        <!-- Core theme CSS (includes Bootstrap)-->
+        
+<style>
+.text-cairo-t{
+    font-family: 'Cairo', sans-serif;
+    font-weight: 800;
+}
+.text-cairo-p{
+    font-family: 'Cairo', sans-serif;
+    font-weight: 400;
+}
+.c-item {
+    height: 480px;
+    background: black;
+}
+.c-img {
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.6);
+    opacity: 0.6;
+}
+hr.divider {
+      height: 0.2rem;
+      max-width: 20rem;
+      margin: 1rem auto;
+      background-color: #8c8c8c;
+      opacity: 1;
+    }      
+</style>
+
+    </head>
+    <body>
+        <!--Section Navigation-->
+        <section>
+            <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+                <div class="container px-4 px-lg-5">
+                    <a class="navbar-brand text-primary text-cairo-t" href="#"><i class="bi bi-shop text-light">&nbsp;&nbsp;</i>متجر المنتجات </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-lg-4 text-cairo-p">
+                            <li class="nav-item"><a class="nav-link active" aria-current="page" href="#!">الرئيسية</a></li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" id="navbarDropdown" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">أصناف المنتجات </a>
+                                <ul class="dropdown-menu text-cairo-p text-end" aria-labelledby="navbarDropdown">
+                                    <li><a class="dropdown-item" href="#phone">● هواتف و أكسسوارات</a></li>
+                                    <li><a class="dropdown-item" href="#kids-games">● ألعاب الاطفال</a></li>
+                                    <li><a class="dropdown-item" href="#kitchen-tools">● مستلزمات المطبخ</a></li>
+                                    <li><a class="dropdown-item" href="#bag">● حقـائب مختلفة</a></li>
+                            </ul>
+                            </li>
+                            <li class="nav-item"><a class="nav-link" href="#products-store">من نحن</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#contact">إتصل بنا</a></li>
+                        </ul>
+                        <form class="d-flex">
+                            <button class="btn btn-outline-primary text-cairo-p" type="submit"> سلة المشتريات
+                                <i class="bi-cart-fill me-1"></i>
+                                <span class="badge bg-primary text-white ms-1 rounded-pill">0</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </nav>
+        </section>
+
+        <!--Section Carousel-->
+        <section>
+            <div id="hero-carousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                  <button type="button" data-bs-target="#hero-carousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                  <button type="button" data-bs-target="#hero-carousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                  <button type="button" data-bs-target="#hero-carousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                  <button type="button" data-bs-target="#hero-carousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                </div>
+            
+                <div class="carousel-inner">
+                  <div class="carousel-item active c-item">
+                    <img src="img/phone-slide.jpg" class="d-block w-100 c-img" alt="Slide 1">
+                    <div class="carousel-caption top-0 mt-4">
+                      <p class="mt-5 fs-3 text-uppercase text-cairo-p">منتجات أصلية وذات جودة</p>
+                      <p class="display-4 fw-bolder text-capitalize text-cairo-t">هواتف ، سمعات ، أغلفة ..</p>
+                      <a href="#phone" class="btn btn-primary px-4 py-2 fs-5 mt-5 text-cairo-p">إنتقل إلى القسم</a>
+                    </div>
+                  </div>
+                  <div class="carousel-item c-item">
+                    <img src="img/Kids-Games-slide.jpg" class="d-block w-100 c-img" alt="Slide 2">
+                    <div class="carousel-caption top-0 mt-4">
+                      <p class="text-uppercase fs-3 mt-5 text-cairo-p">منتجات أصلية وذات جودة</p>
+                      <p class="display-4 fw-bolder text-capitalize text-cairo-t">ألعاب الأطفال ، أكسسوارات ..</p>
+                      <a href="#kids-games" class="btn btn-primary px-4 py-2 fs-5 mt-5 text-cairo-p">إنتقل إلى القسم</a>
+                    </div>
+                  </div>
+                  <div class="carousel-item c-item">
+                    <img src="img/Home-supplies-slide.jpg" class="d-block w-100 c-img" alt="Slide 3">
+                    <div class="carousel-caption top-0 mt-4">
+                      <p class="text-uppercase fs-3 mt-5 text-cairo-p">منتجات أصلية وذات جودة</p>
+                      <p class="display-4 fw-bolder text-capitalize text-cairo-t">مستلزمات المنزل ، المطبخ ..</p>
+                      <a href="#kitchen-tools" class="btn btn-primary px-4 py-2 fs-5 mt-5 text-cairo-p">إنتقل إلى القسم</a>
+                    </div>
+                  </div>
+                  <div class="carousel-item c-item">
+                    <img src="img/bag-slide.jpg" class="d-block w-100 c-img" alt="Slide 4">
+                    <div class="carousel-caption top-0 mt-4">
+                      <p class="text-uppercase fs-3 mt-5 text-cairo-p">منتجات أصلية وذات جودة</p>
+                      <p class="display-4 fw-bolder text-capitalize text-cairo-t">حقائب رياضية  ، مدرسية ..</p>
+                      <a href="#bag" class="btn btn-primary px-4 py-2 fs-5 mt-5 text-cairo-p">إنتقل إلى القسم</a>
+                    </div>
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#hero-carousel" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#hero-carousel" data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Section Items -->
+        <section>
+            <div class="container mt-5">
+                <div class="row gx-4 gx-lg-5 row-cols-2 row-cols-md-4 row-cols-xl-4 justify-content-center text-center">
+                  <div class="col">
+                    <img class="bd-placeholder-img rounded-circle border border-3 shadow mb-3" width="150" height="150" src="img/Classify-phones-Items.jpg"></img>
+                    <h6 class="text-cairo-t text-primary">هاتف و أكسسوارات</h6>
+                  </div>
+    
+                  <div class="col">
+                    <img class="bd-placeholder-img rounded-circle border border-3 shadow mb-3" width="150" height="150" src="img/Kids-Games-items.jpg"></img>
+                    <h6 class="text-cairo-t text-primary">ألعاب الاطفال</h6>
+                  </div>
+                   
+                  <div class="col">
+                    <img class="bd-placeholder-img rounded-circle border border-3 shadow mb-3" width="150" height="150" src="img/kitchen-tools-Items.jpg"></img>
+                    <h6 class="text-cairo-t text-primary">مستلزمات المطبخ </h6>
+                  </div>
+    
+                  <div class="col">
+                    <img class="bd-placeholder-img rounded-circle border border-3 shadow mb-3" width="150" height="150" src="img/bags-Items.jpg"></img>
+                    <h6 class="text-cairo-t text-primary">حقـائب مختلفة  </h6>
+                  </div>
+    
+                </div>
+            </div>
+        </section>
+
+        <!-- Section phone-->
+        <section class="py-5" id="phone">
+            <div class="container">
+                <h2 class="text-center mb-3 text-cairo-t pb-1 mt-3">هواتف و أكسسوارات</h2>
+                <hr class="divider"/>
+            <div class="container px-4 px-lg-5 mt-5">
+                <div class="row gx-4 gx-lg-5 row-cols-1 row-cols-md-2 row-cols-xl-4 justify-content-center">
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <!-- Product image-->
+                            <img class="card-img-top mt-2" src="img/Galaxy-S24.jpg" alt="..." />
+                            <!-- Product details-->
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <!-- Product name-->
+                                    <h5 class="fw-bolder text-cairo-t">هاتف جلاكسي S24</h5>
+                                    <!-- Product reviews-->
+                                    <div class="d-flex justify-content-center small text-warning mb-2">
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                    </div>
+                                    <!-- Product price-->
+                                    <div class="fs-5 fw-bolder">200.000 دج
+                                        <span class="text-muted text-decoration-line-through"></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Product actions-->
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="modal" tabindex="-1" id="modal">
+                                    <div class="modal-dialog">
+                                      <div class="modal-content">
+                                        <div class="modal-header">
+                                          <h5 class="modal-title"></h5>
+                                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                        </div>
+                                        <!-- form-->
+                                            <div class="modal-body">
+                                                    <div class="card mt-2  bg-light">
+                                                        <div class="text-center pt-4 text-cairo-t"><h4>أضف معلوماتك لطلب هذا المنتج</h4>
+                                                        <div class = "container">
+                                                            <form id="contact-form" role="form">
+                                                                <div class="controls">
+                                                            <div class="row">
+                                                                <div class="form-check">
+                                                                    <input type="hidden" class="form-check-input" type="radio" id="product" name="product" value="رغوة تبيض الاسنان" checked>
+                                                                </div>
+                                                            </div>
+                                                            <div class="row">
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_name"></label>
+                                                                        <input id="form_name" type="text" name="name" class="form-control" placeholder="الاسم واللقب *" required="required" data-error="Firstname is required.">
+                                                                    </div>
+                                                                </div>
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_lastname"></label>
+                                                                        <input id="form_lastname" type="text" name="surname" class="form-control" placeholder="رقم الهاتف *" required="required" data-error="Lastname is required.">
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="row">
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_addresss"></label>
+                                                                        <input id="form_address" type="text" name="address" class="form-control" placeholder="العنوان الكامل *" required="required" data-error="Valid email is required.">
+                                                                    </div>
+                                                                </div>
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_need"></label>
+                                                                        <select id="form_need" name="city" class="form-select" required="required" data-error="Please specify your need.">
+                                                                            <option value="" selected disabled>الولاية *</option>
+                                                                            <option value="الشلف">الشلف</option>
+                                                                            <option value="ام البواقي">ام البواقي</option>
+                                                                            <option value="باتنة">باتنة</option>
+                                                                            <option value="بجاية">بجابة</option>
+                                                                            <option value="البليدة">البليدة</option>
+                                                                            <option value="البويرة">البويرة</option>
+                                                                            <option value="تبسة">تبسة</option>
+                                                                            <option value="تلمسان">تلمسان</option>
+                                                                            <option value="تيارت">تيارت</option>
+                                                                            <option value="تيزي وزو">تيزي وزو</option>
+                                                                            <option value="الجزائر">الجزائر</option>
+                                                                            <option value="جيجل">جيجل</option>
+                                                                            <option value="سطيف">سطيف</option>
+                                                                            <option value="سعيدة">سعيدة</option>
+                                                                            <option value="سكيكدة">سكيكدة</option>
+                                                                            <option value="سيدي بلعباس">سيدي بلعباس</option>
+                                                                            <option value="عنابة">عنابة</option>
+                                                                            <option value="قالمة">قالمة</option>
+                                                                            <option value="قسنطينة">قسنطينة</option>
+                                                                            <option value="المدية">المدية</option>
+                                                                            <option value="مستغانم">مستغانم</option>
+                                                                            <option value="المسيلة">المسيلة</option>
+                                                                            <option value="معسكر">معسكر</option>
+                                                                            <option value="وهران">وهران</option>
+                                                                            <option value="برج بوعريريج">برج بوعريريج</option>
+                                                                            <option value="بومرداس">بومرداس</option>
+                                                                            <option value="الطارف">الطارف</option>
+                                                                            <option value="تيسمسيلت">تيسمسيلت</option>
+                                                                            <option value="خنشلة">خنشلة</option>
+                                                                            <option value="سوق أهراس">سوق أهراس</option>
+                                                                            <option value="تيبازة">تيبازة</option>
+                                                                            <option value="ميلة">ميلة</option>
+                                                                            <option value="عين الدفلى">عين الدفلى</option>
+                                                                            <option value="عين تيمشنت">عين تيمشنت</option>
+                                                                            <option value="غليزان">غليزان</option>
+                                                                        </select>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="row">
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_need"></label>
+                                                                        <select name="quantity[]" class="form-select" data-error="Please specify your need." required>
+                                                                            <option disabled selected>الكمية *</option>
+                                                                            <option value="1">1</option>
+                                                                            <option value="2">2</option>
+                                                                            <option value="3">3</option>
+                                                                            <option value="4">4</option>
+                                                                            <option value="5">5</option>
+                                                                            <option value="6">6</option>
+                                                                            <option value="7">7</option>
+                                                                            <option value="8">8</option>
+                                                                            <option value="9">9</option>
+                                                                            <option value="10">10</option>
+                                                                        </select>
+                                                                        <div class="px-1 col-3">
+                                                                            <input type="hidden" step="any" class="form-control rounded-0 text-end" value="2000" name="unit_price[]">
+                                                                        </div>
+                                                                        <div class="px-1 col-3">
+                                                                            <input type="hidden" class="form-control rounded-0 text-end" value="0" readonly name="item_total[]">
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_need"></label>
+                                                                        <select id="tax_perc" name="delivery" class="form-select" data-error="Please specify your need." required>
+                                                                            <option disabled selected>مكان التوصيل *</option>
+                                                                            <option value="400">التوصيل للمكتب-400دج</option>
+                                                                            <option value="700">التوصيل للمنزل-700دج</option>
+                                                                        </select>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="container pt-4">
+                                                                    <div class=" pb-3"><label class="">إختر اللون :</label></div>
+                                                                    <div class="row justify-content-center flex-row-reverse">
+                                                                      <div class="col-2 btn-group " role="group" aria-label="Basic radio button group" style="width: 5rem;">
+                                                                        <input type="radio" class="btn-check" name="btnradio" id="btnradio1" autocomplete="off" checked>
+                                                                        <label class="btn btn-outline-primary" for="btnradio1">أزرق</label>
+                                                                      </div>
+                                                                      <div class="col-2 btn-group " role="group" aria-label="Basic radio button group" style="width: 5rem;">
+                                                                        <input type="radio" class="btn-check" name="btnradio" id="btnradio2" autocomplete="off" checked>
+                                                                        <label class="btn btn-outline-warning" for="btnradio2">أصفر</label>
+                                                                      </div>
+                                                                      <div class="col-2 btn-group " role="group" aria-label="Basic radio button group" style="width: 5rem;">
+                                                                        <input type="radio" class="btn-check" name="btnradio" id="btnradio3" autocomplete="off" checked>
+                                                                        <label class="btn btn-outline-danger" for="btnradio3">أحمر</label>
+                                                                      </div>
+                                                                      <div class="col-2 btn-group " role="group" aria-label="Basic radio button group" style="width: 5rem;">
+                                                                        <input type="radio" class="btn-check" name="btnradio" id="btnradio4" autocomplete="off" checked>
+                                                                        <label class="btn btn-outline-dark" for="btnradio4">أسود</label>
+                                                                      </div>
+                                                                    </div>
+                                                                  </div>
+                                                                  <br>
+                                                                </div>
+                                                                <br>
+                                                                <br>
+                                                            <div class="list-group-item">
+                                                                <div class="list-group-item">
+                                                                    <div class="d-grid gap-2 col-12">   
+                                                                        <input type="submit" class="btn btn-primary btn-send pt-2 btn-block text-cairo-t"value="إرسال الطلب">
+                                                                    </div><br>
+                                                                </div>
+                                                            </div>
+                                                            </div>
+                                                        </div>
+                                                            <hr><label class="text-cairo-t d-flex justify-content-start"><b><i class="bi bi-cart-check px-2 h3"></i>&nbsp; تفاصيل الطلب :</b></label>
+                                                            <br>
+                                                            <div class="list-group rounded-0 " id="total_summary">
+                                                                <div class="list-group-item">
+                                                                    <div class="d-flex">
+                                                                        <div class="col-auto pe-5 text-cairo-t">سعر المنتج :</div>
+                                                                        <div class="col-3 text-start fw-bold" id="sub_total">0</div>&nbsp;<b class="text-cairo-t">دج</b>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="list-group-item">
+                                                                    <div class="d-flex ">
+                                                                        <div class="col-auto pe-4 text-cairo-t">سعر التوصيل :&nbsp;&nbsp;</div>
+                                                                        <div class="col-3 text-start fw-bold" id="tax_amount">0</a></div>&nbsp;<b class="text-cairo-t">دج</b>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="list-group-item">
+                                                                    <div class="d-flex">
+                                                                        <div class="col-auto pe-4 text-cairo-t">المبلغ الاجمالي :</div>
+                                                                        <div class="col-3 text-start fw-bold" id="total">0</div>&nbsp;<b class="text-cairo-t">دج</b>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </form>
+                                            </div>
+                                        </div>
+                                    </div>
+                                  </div>
+                                  <!-- button-->
+                                <div class="text-center text-cairo-p"><a class="btn btn-outline-dark mt-auto" href="#" data-bs-toggle="modal" data-bs-target="#modal">قدم الطلب</a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <!-- Sale badge-->
+                            <div class="badge bg-primary text-white position-absolute text-cairo-p" style="top: 0.5rem; right: 0.5rem">تخفيض</div>
+                            <!-- Product image-->
+                            <img class="card-img-top mt-2" src="img/airpods-pro-2.jpg" alt="..." />
+                            <!-- Product details-->
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <!-- Product name-->
+                                    <h5 class="fw-bolder text-cairo-t">إير بودز برو 2</h5>
+                                    <!-- Product reviews-->
+                                    <div class="d-flex justify-content-center small text-warning mb-2">
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star"></div>
+                                    </div>
+                                    <!-- Product price-->
+                                    <div class="fs-5 fw-bolder">7.500 دج
+                                        <span class="text-muted text-decoration-line-through">9.200 دج</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Product actions-->
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="modal" tabindex="-1" id="modal">
+                                    <div class="modal-dialog">
+                                      <div class="modal-content">
+                                        <div class="modal-header">
+                                          <h5 class="modal-title"></h5>
+                                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                        </div>
+                                        <!-- form-->
+                                            <div class="modal-body">
+                                                    <div class="card mt-2  bg-light">
+                                                        <div class="text-center pt-4 text-cairo-t"><h4>أضف معلوماتك لطلب هذا المنتج</h4>
+                                                        <div class = "container">
+                                                            <form id="contact-form" role="form">
+                                                                <div class="controls">
+                                                            <div class="row">
+                                                                <div class="form-check">
+                                                                    <input type="hidden" class="form-check-input" type="radio" id="product" name="product" value="رغوة تبيض الاسنان" checked>
+                                                                </div>
+                                                            </div>
+                                                            <div class="row">
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_name"></label>
+                                                                        <input id="form_name" type="text" name="name" class="form-control" placeholder="الاسم واللقب *" required="required" data-error="Firstname is required.">
+                                                                    </div>
+                                                                </div>
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_lastname"></label>
+                                                                        <input id="form_lastname" type="text" name="surname" class="form-control" placeholder="رقم الهاتف *" required="required" data-error="Lastname is required.">
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="row">
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_addresss"></label>
+                                                                        <input id="form_address" type="text" name="address" class="form-control" placeholder="العنوان الكامل *" required="required" data-error="Valid email is required.">
+                                                                    </div>
+                                                                </div>
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_need"></label>
+                                                                        <select id="form_need" name="city" class="form-select" required="required" data-error="Please specify your need.">
+                                                                            <option value="" selected disabled>الولاية *</option>
+                                                                            <option value="الشلف">الشلف</option>
+                                                                            <option value="ام البواقي">ام البواقي</option>
+                                                                            <option value="باتنة">باتنة</option>
+                                                                            <option value="بجاية">بجابة</option>
+                                                                            <option value="البليدة">البليدة</option>
+                                                                            <option value="البويرة">البويرة</option>
+                                                                            <option value="تبسة">تبسة</option>
+                                                                            <option value="تلمسان">تلمسان</option>
+                                                                            <option value="تيارت">تيارت</option>
+                                                                            <option value="تيزي وزو">تيزي وزو</option>
+                                                                            <option value="الجزائر">الجزائر</option>
+                                                                            <option value="جيجل">جيجل</option>
+                                                                            <option value="سطيف">سطيف</option>
+                                                                            <option value="سعيدة">سعيدة</option>
+                                                                            <option value="سكيكدة">سكيكدة</option>
+                                                                            <option value="سيدي بلعباس">سيدي بلعباس</option>
+                                                                            <option value="عنابة">عنابة</option>
+                                                                            <option value="قالمة">قالمة</option>
+                                                                            <option value="قسنطينة">قسنطينة</option>
+                                                                            <option value="المدية">المدية</option>
+                                                                            <option value="مستغانم">مستغانم</option>
+                                                                            <option value="المسيلة">المسيلة</option>
+                                                                            <option value="معسكر">معسكر</option>
+                                                                            <option value="وهران">وهران</option>
+                                                                            <option value="برج بوعريريج">برج بوعريريج</option>
+                                                                            <option value="بومرداس">بومرداس</option>
+                                                                            <option value="الطارف">الطارف</option>
+                                                                            <option value="تيسمسيلت">تيسمسيلت</option>
+                                                                            <option value="خنشلة">خنشلة</option>
+                                                                            <option value="سوق أهراس">سوق أهراس</option>
+                                                                            <option value="تيبازة">تيبازة</option>
+                                                                            <option value="ميلة">ميلة</option>
+                                                                            <option value="عين الدفلى">عين الدفلى</option>
+                                                                            <option value="عين تيمشنت">عين تيمشنت</option>
+                                                                            <option value="غليزان">غليزان</option>
+                                                                        </select>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="row">
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_need"></label>
+                                                                        <select name="quantity[]" class="form-select" data-error="Please specify your need." required>
+                                                                            <option disabled selected>الكمية *</option>
+                                                                            <option value="1">1</option>
+                                                                            <option value="2">2</option>
+                                                                            <option value="3">3</option>
+                                                                            <option value="4">4</option>
+                                                                            <option value="5">5</option>
+                                                                            <option value="6">6</option>
+                                                                            <option value="7">7</option>
+                                                                            <option value="8">8</option>
+                                                                            <option value="9">9</option>
+                                                                            <option value="10">10</option>
+                                                                        </select>
+                                                                        <div class="px-1 col-3">
+                                                                            <input type="hidden" step="any" class="form-control rounded-0 text-end" value="2000" name="unit_price[]">
+                                                                        </div>
+                                                                        <div class="px-1 col-3">
+                                                                            <input type="hidden" class="form-control rounded-0 text-end" value="0" readonly name="item_total[]">
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_need"></label>
+                                                                        <select id="tax_perc" name="delivery" class="form-select" data-error="Please specify your need." required>
+                                                                            <option disabled selected>مكان التوصيل *</option>
+                                                                            <option value="400">التوصيل للمكتب-400دج</option>
+                                                                            <option value="700">التوصيل للمنزل-700دج</option>
+                                                                        </select>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="container pt-4">
+                                                                    <div class=" pb-3"><label class="">إختر اللون :</label></div>
+                                                                    <div class="row justify-content-center flex-row-reverse">
+                                                                      <div class="col-2 btn-group " role="group" aria-label="Basic radio button group" style="width: 5rem;">
+                                                                        <input type="radio" class="btn-check" name="btnradio" id="btnradio1" autocomplete="off" checked>
+                                                                        <label class="btn btn-outline-primary" for="btnradio1">أزرق</label>
+                                                                      </div>
+                                                                      <div class="col-2 btn-group " role="group" aria-label="Basic radio button group" style="width: 5rem;">
+                                                                        <input type="radio" class="btn-check" name="btnradio" id="btnradio2" autocomplete="off" checked>
+                                                                        <label class="btn btn-outline-warning" for="btnradio2">أصفر</label>
+                                                                      </div>
+                                                                      <div class="col-2 btn-group " role="group" aria-label="Basic radio button group" style="width: 5rem;">
+                                                                        <input type="radio" class="btn-check" name="btnradio" id="btnradio3" autocomplete="off" checked>
+                                                                        <label class="btn btn-outline-danger" for="btnradio3">أحمر</label>
+                                                                      </div>
+                                                                      <div class="col-2 btn-group " role="group" aria-label="Basic radio button group" style="width: 5rem;">
+                                                                        <input type="radio" class="btn-check" name="btnradio" id="btnradio4" autocomplete="off" checked>
+                                                                        <label class="btn btn-outline-dark" for="btnradio4">أسود</label>
+                                                                      </div>
+                                                                    </div>
+                                                                  </div>
+                                                                  <br>
+                                                                </div>
+                                                                <br>
+                                                                <br>
+                                                            <div class="list-group-item">
+                                                                <div class="list-group-item">
+                                                                    <div class="d-grid gap-2 col-12">   
+                                                                        <input type="submit" class="btn btn-primary btn-send pt-2 btn-block text-cairo-t"value="إرسال الطلب">
+                                                                    </div><br>
+                                                                </div>
+                                                            </div>
+                                                            </div>
+                                                        </div>
+                                                            <hr><label class="text-cairo-t d-flex justify-content-start"><b><i class="bi bi-cart-check px-2 h3"></i>&nbsp; تفاصيل الطلب :</b></label>
+                                                            <br>
+                                                            <div class="list-group rounded-0 " id="total_summary">
+                                                                <div class="list-group-item">
+                                                                    <div class="d-flex">
+                                                                        <div class="col-auto pe-5 text-cairo-t">سعر المنتج :</div>
+                                                                        <div class="col-3 text-start fw-bold" id="sub_total">0</div>&nbsp;<b class="text-cairo-t">دج</b>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="list-group-item">
+                                                                    <div class="d-flex ">
+                                                                        <div class="col-auto pe-4 text-cairo-t">سعر التوصيل :&nbsp;&nbsp;</div>
+                                                                        <div class="col-3 text-start fw-bold" id="tax_amount">0</a></div>&nbsp;<b class="text-cairo-t">دج</b>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="list-group-item">
+                                                                    <div class="d-flex">
+                                                                        <div class="col-auto pe-4 text-cairo-t">المبلغ الاجمالي :</div>
+                                                                        <div class="col-3 text-start fw-bold" id="total">0</div>&nbsp;<b class="text-cairo-t">دج</b>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </form>
+                                            </div>
+                                        </div>
+                                    </div>
+                                  </div>
+                                  <!-- button-->
+                                <div class="text-center text-cairo-p"><a class="btn btn-outline-dark mt-auto" href="#" data-bs-toggle="modal" data-bs-target="#modal">قدم الطلب</a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <!-- Sale badge-->
+                            <div class="badge bg-primary text-white position-absolute text-cairo-p" style="top: 0.5rem; right: 0.5rem">تخفيض</div>
+                            <!-- Product image-->
+                            <img class="card-img-top mt-2" src="img/cover-galaxy-s24.jpg" alt="..." />
+                            <!-- Product details-->
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <!-- Product name-->
+                                    <h5 class="fw-bolder text-cairo-t">غلاف جلاكسي S24</h5>
+                                    <!-- Product reviews-->
+                                    <div class="d-flex justify-content-center small text-warning mb-2">
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star"></div>
+                                    </div>
+                                    <!-- Product price-->
+                                    <div class="fs-5 fw-bolder">2.200 دج
+                                        <span class="text-muted text-decoration-line-through">3.500 دج</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Product actions-->
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="modal" tabindex="-1" id="modal">
+                                    <div class="modal-dialog">
+                                      <div class="modal-content">
+                                        <div class="modal-header">
+                                          <h5 class="modal-title"></h5>
+                                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                        </div>
+                                        <!-- form-->
+                                            <div class="modal-body">
+                                                    <div class="card mt-2  bg-light">
+                                                        <div class="text-center pt-4 text-cairo-t"><h4>أضف معلوماتك لطلب هذا المنتج</h4>
+                                                        <div class = "container">
+                                                            <form id="contact-form" role="form">
+                                                                <div class="controls">
+                                                            <div class="row">
+                                                                <div class="form-check">
+                                                                    <input type="hidden" class="form-check-input" type="radio" id="product" name="product" value="رغوة تبيض الاسنان" checked>
+                                                                </div>
+                                                            </div>
+                                                            <div class="row">
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_name"></label>
+                                                                        <input id="form_name" type="text" name="name" class="form-control" placeholder="الاسم واللقب *" required="required" data-error="Firstname is required.">
+                                                                    </div>
+                                                                </div>
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_lastname"></label>
+                                                                        <input id="form_lastname" type="text" name="surname" class="form-control" placeholder="رقم الهاتف *" required="required" data-error="Lastname is required.">
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="row">
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_addresss"></label>
+                                                                        <input id="form_address" type="text" name="address" class="form-control" placeholder="العنوان الكامل *" required="required" data-error="Valid email is required.">
+                                                                    </div>
+                                                                </div>
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_need"></label>
+                                                                        <select id="form_need" name="city" class="form-select" required="required" data-error="Please specify your need.">
+                                                                            <option value="" selected disabled>الولاية *</option>
+                                                                            <option value="الشلف">الشلف</option>
+                                                                            <option value="ام البواقي">ام البواقي</option>
+                                                                            <option value="باتنة">باتنة</option>
+                                                                            <option value="بجاية">بجابة</option>
+                                                                            <option value="البليدة">البليدة</option>
+                                                                            <option value="البويرة">البويرة</option>
+                                                                            <option value="تبسة">تبسة</option>
+                                                                            <option value="تلمسان">تلمسان</option>
+                                                                            <option value="تيارت">تيارت</option>
+                                                                            <option value="تيزي وزو">تيزي وزو</option>
+                                                                            <option value="الجزائر">الجزائر</option>
+                                                                            <option value="جيجل">جيجل</option>
+                                                                            <option value="سطيف">سطيف</option>
+                                                                            <option value="سعيدة">سعيدة</option>
+                                                                            <option value="سكيكدة">سكيكدة</option>
+                                                                            <option value="سيدي بلعباس">سيدي بلعباس</option>
+                                                                            <option value="عنابة">عنابة</option>
+                                                                            <option value="قالمة">قالمة</option>
+                                                                            <option value="قسنطينة">قسنطينة</option>
+                                                                            <option value="المدية">المدية</option>
+                                                                            <option value="مستغانم">مستغانم</option>
+                                                                            <option value="المسيلة">المسيلة</option>
+                                                                            <option value="معسكر">معسكر</option>
+                                                                            <option value="وهران">وهران</option>
+                                                                            <option value="برج بوعريريج">برج بوعريريج</option>
+                                                                            <option value="بومرداس">بومرداس</option>
+                                                                            <option value="الطارف">الطارف</option>
+                                                                            <option value="تيسمسيلت">تيسمسيلت</option>
+                                                                            <option value="خنشلة">خنشلة</option>
+                                                                            <option value="سوق أهراس">سوق أهراس</option>
+                                                                            <option value="تيبازة">تيبازة</option>
+                                                                            <option value="ميلة">ميلة</option>
+                                                                            <option value="عين الدفلى">عين الدفلى</option>
+                                                                            <option value="عين تيمشنت">عين تيمشنت</option>
+                                                                            <option value="غليزان">غليزان</option>
+                                                                        </select>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="row">
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_need"></label>
+                                                                        <select name="quantity[]" class="form-select" data-error="Please specify your need." required>
+                                                                            <option disabled selected>الكمية *</option>
+                                                                            <option value="1">1</option>
+                                                                            <option value="2">2</option>
+                                                                            <option value="3">3</option>
+                                                                            <option value="4">4</option>
+                                                                            <option value="5">5</option>
+                                                                            <option value="6">6</option>
+                                                                            <option value="7">7</option>
+                                                                            <option value="8">8</option>
+                                                                            <option value="9">9</option>
+                                                                            <option value="10">10</option>
+                                                                        </select>
+                                                                        <div class="px-1 col-3">
+                                                                            <input type="hidden" step="any" class="form-control rounded-0 text-end" value="2000" name="unit_price[]">
+                                                                        </div>
+                                                                        <div class="px-1 col-3">
+                                                                            <input type="hidden" class="form-control rounded-0 text-end" value="0" readonly name="item_total[]">
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_need"></label>
+                                                                        <select id="tax_perc" name="delivery" class="form-select" data-error="Please specify your need." required>
+                                                                            <option disabled selected>مكان التوصيل *</option>
+                                                                            <option value="400">التوصيل للمكتب-400دج</option>
+                                                                            <option value="700">التوصيل للمنزل-700دج</option>
+                                                                        </select>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="container pt-4">
+                                                                    <div class=" pb-3"><label class="">إختر اللون :</label></div>
+                                                                    <div class="row justify-content-center flex-row-reverse">
+                                                                      <div class="col-2 btn-group " role="group" aria-label="Basic radio button group" style="width: 5rem;">
+                                                                        <input type="radio" class="btn-check" name="btnradio" id="btnradio1" autocomplete="off" checked>
+                                                                        <label class="btn btn-outline-primary" for="btnradio1">أزرق</label>
+                                                                      </div>
+                                                                      <div class="col-2 btn-group " role="group" aria-label="Basic radio button group" style="width: 5rem;">
+                                                                        <input type="radio" class="btn-check" name="btnradio" id="btnradio2" autocomplete="off" checked>
+                                                                        <label class="btn btn-outline-warning" for="btnradio2">أصفر</label>
+                                                                      </div>
+                                                                      <div class="col-2 btn-group " role="group" aria-label="Basic radio button group" style="width: 5rem;">
+                                                                        <input type="radio" class="btn-check" name="btnradio" id="btnradio3" autocomplete="off" checked>
+                                                                        <label class="btn btn-outline-danger" for="btnradio3">أحمر</label>
+                                                                      </div>
+                                                                      <div class="col-2 btn-group " role="group" aria-label="Basic radio button group" style="width: 5rem;">
+                                                                        <input type="radio" class="btn-check" name="btnradio" id="btnradio4" autocomplete="off" checked>
+                                                                        <label class="btn btn-outline-dark" for="btnradio4">أسود</label>
+                                                                      </div>
+                                                                    </div>
+                                                                  </div>
+                                                                  <br>
+                                                                </div>
+                                                                <br>
+                                                                <br>
+                                                            <div class="list-group-item">
+                                                                <div class="list-group-item">
+                                                                    <div class="d-grid gap-2 col-12">   
+                                                                        <input type="submit" class="btn btn-primary btn-send pt-2 btn-block text-cairo-t"value="إرسال الطلب">
+                                                                    </div><br>
+                                                                </div>
+                                                            </div>
+                                                            </div>
+                                                        </div>
+                                                            <hr><label class="text-cairo-t d-flex justify-content-start"><b><i class="bi bi-cart-check px-2 h3"></i>&nbsp; تفاصيل الطلب :</b></label>
+                                                            <br>
+                                                            <div class="list-group rounded-0 " id="total_summary">
+                                                                <div class="list-group-item">
+                                                                    <div class="d-flex">
+                                                                        <div class="col-auto pe-5 text-cairo-t">سعر المنتج :</div>
+                                                                        <div class="col-3 text-start fw-bold" id="sub_total">0</div>&nbsp;<b class="text-cairo-t">دج</b>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="list-group-item">
+                                                                    <div class="d-flex ">
+                                                                        <div class="col-auto pe-4 text-cairo-t">سعر التوصيل :&nbsp;&nbsp;</div>
+                                                                        <div class="col-3 text-start fw-bold" id="tax_amount">0</a></div>&nbsp;<b class="text-cairo-t">دج</b>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="list-group-item">
+                                                                    <div class="d-flex">
+                                                                        <div class="col-auto pe-4 text-cairo-t">المبلغ الاجمالي :</div>
+                                                                        <div class="col-3 text-start fw-bold" id="total">0</div>&nbsp;<b class="text-cairo-t">دج</b>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </form>
+                                            </div>
+                                        </div>
+                                    </div>
+                                  </div>
+                                  <!-- button-->
+                                <div class="text-center text-cairo-p"><a class="btn btn-outline-dark mt-auto" href="#" data-bs-toggle="modal" data-bs-target="#modal">قدم الطلب</a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <!-- Product image-->
+                            <img class="card-img-top mt-2" src="img/Charger.jpg" alt="..." />
+                            <!-- Product details-->
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <!-- Product name-->
+                                    <h5 class="fw-bolder text-cairo-t">شاحن W65</h5>
+                                    <!-- Product reviews-->
+                                    <div class="d-flex justify-content-center small text-warning mb-2">
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star"></div>
+                                        <div class="bi-star"></div>
+                                    </div>
+                                    <!-- Product price-->
+                                    <div class="fs-5 fw-bolder">4.500 دج
+                                        <span class="text-muted text-decoration-line-through"></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Product actions-->
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="modal" tabindex="-1" id="modal">
+                                    <div class="modal-dialog">
+                                      <div class="modal-content">
+                                        <div class="modal-header">
+                                          <h5 class="modal-title"></h5>
+                                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                        </div>
+                                        <!-- form-->
+                                            <div class="modal-body">
+                                                    <div class="card mt-2  bg-light">
+                                                        <div class="text-center pt-4 text-cairo-t"><h4>أضف معلوماتك لطلب هذا المنتج</h4>
+                                                        <div class = "container">
+                                                            <form id="contact-form" role="form">
+                                                                <div class="controls">
+                                                            <div class="row">
+                                                                <div class="form-check">
+                                                                    <input type="hidden" class="form-check-input" type="radio" id="product" name="product" value="رغوة تبيض الاسنان" checked>
+                                                                </div>
+                                                            </div>
+                                                            <div class="row">
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_name"></label>
+                                                                        <input id="form_name" type="text" name="name" class="form-control" placeholder="الاسم واللقب *" required="required" data-error="Firstname is required.">
+                                                                    </div>
+                                                                </div>
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_lastname"></label>
+                                                                        <input id="form_lastname" type="text" name="surname" class="form-control" placeholder="رقم الهاتف *" required="required" data-error="Lastname is required.">
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="row">
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_addresss"></label>
+                                                                        <input id="form_address" type="text" name="address" class="form-control" placeholder="العنوان الكامل *" required="required" data-error="Valid email is required.">
+                                                                    </div>
+                                                                </div>
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_need"></label>
+                                                                        <select id="form_need" name="city" class="form-select" required="required" data-error="Please specify your need.">
+                                                                            <option value="" selected disabled>الولاية *</option>
+                                                                            <option value="الشلف">الشلف</option>
+                                                                            <option value="ام البواقي">ام البواقي</option>
+                                                                            <option value="باتنة">باتنة</option>
+                                                                            <option value="بجاية">بجابة</option>
+                                                                            <option value="البليدة">البليدة</option>
+                                                                            <option value="البويرة">البويرة</option>
+                                                                            <option value="تبسة">تبسة</option>
+                                                                            <option value="تلمسان">تلمسان</option>
+                                                                            <option value="تيارت">تيارت</option>
+                                                                            <option value="تيزي وزو">تيزي وزو</option>
+                                                                            <option value="الجزائر">الجزائر</option>
+                                                                            <option value="جيجل">جيجل</option>
+                                                                            <option value="سطيف">سطيف</option>
+                                                                            <option value="سعيدة">سعيدة</option>
+                                                                            <option value="سكيكدة">سكيكدة</option>
+                                                                            <option value="سيدي بلعباس">سيدي بلعباس</option>
+                                                                            <option value="عنابة">عنابة</option>
+                                                                            <option value="قالمة">قالمة</option>
+                                                                            <option value="قسنطينة">قسنطينة</option>
+                                                                            <option value="المدية">المدية</option>
+                                                                            <option value="مستغانم">مستغانم</option>
+                                                                            <option value="المسيلة">المسيلة</option>
+                                                                            <option value="معسكر">معسكر</option>
+                                                                            <option value="وهران">وهران</option>
+                                                                            <option value="برج بوعريريج">برج بوعريريج</option>
+                                                                            <option value="بومرداس">بومرداس</option>
+                                                                            <option value="الطارف">الطارف</option>
+                                                                            <option value="تيسمسيلت">تيسمسيلت</option>
+                                                                            <option value="خنشلة">خنشلة</option>
+                                                                            <option value="سوق أهراس">سوق أهراس</option>
+                                                                            <option value="تيبازة">تيبازة</option>
+                                                                            <option value="ميلة">ميلة</option>
+                                                                            <option value="عين الدفلى">عين الدفلى</option>
+                                                                            <option value="عين تيمشنت">عين تيمشنت</option>
+                                                                            <option value="غليزان">غليزان</option>
+                                                                        </select>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="row">
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_need"></label>
+                                                                        <select name="quantity[]" class="form-select" data-error="Please specify your need." required>
+                                                                            <option disabled selected>الكمية *</option>
+                                                                            <option value="1">1</option>
+                                                                            <option value="2">2</option>
+                                                                            <option value="3">3</option>
+                                                                            <option value="4">4</option>
+                                                                            <option value="5">5</option>
+                                                                            <option value="6">6</option>
+                                                                            <option value="7">7</option>
+                                                                            <option value="8">8</option>
+                                                                            <option value="9">9</option>
+                                                                            <option value="10">10</option>
+                                                                        </select>
+                                                                        <div class="px-1 col-3">
+                                                                            <input type="hidden" step="any" class="form-control rounded-0 text-end" value="2000" name="unit_price[]">
+                                                                        </div>
+                                                                        <div class="px-1 col-3">
+                                                                            <input type="hidden" class="form-control rounded-0 text-end" value="0" readonly name="item_total[]">
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_need"></label>
+                                                                        <select id="tax_perc" name="delivery" class="form-select" data-error="Please specify your need." required>
+                                                                            <option disabled selected>مكان التوصيل *</option>
+                                                                            <option value="400">التوصيل للمكتب-400دج</option>
+                                                                            <option value="700">التوصيل للمنزل-700دج</option>
+                                                                        </select>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="container pt-4">
+                                                                    <div class=" pb-3"><label class="">إختر اللون :</label></div>
+                                                                    <div class="row justify-content-center flex-row-reverse">
+                                                                      <div class="col-2 btn-group " role="group" aria-label="Basic radio button group" style="width: 5rem;">
+                                                                        <input type="radio" class="btn-check" name="btnradio" id="btnradio1" autocomplete="off" checked>
+                                                                        <label class="btn btn-outline-primary" for="btnradio1">أزرق</label>
+                                                                      </div>
+                                                                      <div class="col-2 btn-group " role="group" aria-label="Basic radio button group" style="width: 5rem;">
+                                                                        <input type="radio" class="btn-check" name="btnradio" id="btnradio2" autocomplete="off" checked>
+                                                                        <label class="btn btn-outline-warning" for="btnradio2">أصفر</label>
+                                                                      </div>
+                                                                      <div class="col-2 btn-group " role="group" aria-label="Basic radio button group" style="width: 5rem;">
+                                                                        <input type="radio" class="btn-check" name="btnradio" id="btnradio3" autocomplete="off" checked>
+                                                                        <label class="btn btn-outline-danger" for="btnradio3">أحمر</label>
+                                                                      </div>
+                                                                      <div class="col-2 btn-group " role="group" aria-label="Basic radio button group" style="width: 5rem;">
+                                                                        <input type="radio" class="btn-check" name="btnradio" id="btnradio4" autocomplete="off" checked>
+                                                                        <label class="btn btn-outline-dark" for="btnradio4">أسود</label>
+                                                                      </div>
+                                                                    </div>
+                                                                  </div>
+                                                                  <br>
+                                                                </div>
+                                                                <br>
+                                                                <br>
+                                                            <div class="list-group-item">
+                                                                <div class="list-group-item">
+                                                                    <div class="d-grid gap-2 col-12">   
+                                                                        <input type="submit" class="btn btn-primary btn-send pt-2 btn-block text-cairo-t"value="إرسال الطلب">
+                                                                    </div><br>
+                                                                </div>
+                                                            </div>
+                                                            </div>
+                                                        </div>
+                                                            <hr><label class="text-cairo-t d-flex justify-content-start"><b><i class="bi bi-cart-check px-2 h3"></i>&nbsp; تفاصيل الطلب :</b></label>
+                                                            <br>
+                                                            <div class="list-group rounded-0 " id="total_summary">
+                                                                <div class="list-group-item">
+                                                                    <div class="d-flex">
+                                                                        <div class="col-auto pe-5 text-cairo-t">سعر المنتج :</div>
+                                                                        <div class="col-3 text-start fw-bold" id="sub_total">0</div>&nbsp;<b class="text-cairo-t">دج</b>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="list-group-item">
+                                                                    <div class="d-flex ">
+                                                                        <div class="col-auto pe-4 text-cairo-t">سعر التوصيل :&nbsp;&nbsp;</div>
+                                                                        <div class="col-3 text-start fw-bold" id="tax_amount">0</a></div>&nbsp;<b class="text-cairo-t">دج</b>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="list-group-item">
+                                                                    <div class="d-flex">
+                                                                        <div class="col-auto pe-4 text-cairo-t">المبلغ الاجمالي :</div>
+                                                                        <div class="col-3 text-start fw-bold" id="total">0</div>&nbsp;<b class="text-cairo-t">دج</b>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </form>
+                                            </div>
+                                        </div>
+                                    </div>
+                                  </div>
+                                  <!-- button-->
+                                <div class="text-center text-cairo-p"><a class="btn btn-outline-dark mt-auto" href="#" data-bs-toggle="modal" data-bs-target="#modal">قدم الطلب</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div><hr>
+        </section>
+
+        <!-- Section Kids Games-->
+        <section class="py-3" id="kids-games">
+            <div class="container">
+                <h2 class="text-center mb-3 text-cairo-t pb-1 mt-3">ألعاب الاطفال</h2>
+                <hr class="divider"/>
+            <div class="container px-4 px-lg-5 mt-5">
+                <div class="row gx-4 gx-lg-5 row-cols-1 row-cols-md-2 row-cols-xl-4 justify-content-center">
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <!-- Product image-->
+                            <img class="card-img-top mt-2" src="img/Kids-Games-1.jpg" alt="..." />
+                            <!-- Product details-->
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <!-- Product name-->
+                                    <h5 class="fw-bolder text-cairo-t"> دمية الصبار </h5>
+                                    <!-- Product reviews-->
+                                    <div class="d-flex justify-content-center small text-warning mb-2">
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                    </div>
+                                    <!-- Product price-->
+                                    <div class="fs-5 fw-bolder">2.000 دج
+                                        <span class="text-muted text-decoration-line-through"></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Product actions-->
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="modal" tabindex="-1" id="modal">
+                                    <div class="modal-dialog">
+                                      <div class="modal-content">
+                                        <div class="modal-header">
+                                          <h5 class="modal-title"></h5>
+                                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                        </div>
+                                        <!-- form-->
+                                            <div class="modal-body">
+                                                    <div class="card mt-2  bg-light">
+                                                        <div class="text-center pt-4 text-cairo-t"><h4>أضف معلوماتك لطلب هذا المنتج</h4>
+                                                        <div class = "container">
+                                                            <form id="contact-form" role="form">
+                                                                <div class="controls">
+                                                            <div class="row">
+                                                                <div class="form-check">
+                                                                    <input type="hidden" class="form-check-input" type="radio" id="product" name="product" value="رغوة تبيض الاسنان" checked>
+                                                                </div>
+                                                            </div>
+                                                            <div class="row">
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_name"></label>
+                                                                        <input id="form_name" type="text" name="name" class="form-control" placeholder="الاسم واللقب *" required="required" data-error="Firstname is required.">
+                                                                    </div>
+                                                                </div>
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_lastname"></label>
+                                                                        <input id="form_lastname" type="text" name="surname" class="form-control" placeholder="رقم الهاتف *" required="required" data-error="Lastname is required.">
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="row">
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_addresss"></label>
+                                                                        <input id="form_address" type="text" name="address" class="form-control" placeholder="العنوان الكامل *" required="required" data-error="Valid email is required.">
+                                                                    </div>
+                                                                </div>
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_need"></label>
+                                                                        <select id="form_need" name="city" class="form-select" required="required" data-error="Please specify your need.">
+                                                                            <option value="" selected disabled>الولاية *</option>
+                                                                            <option value="الشلف">الشلف</option>
+                                                                            <option value="ام البواقي">ام البواقي</option>
+                                                                            <option value="باتنة">باتنة</option>
+                                                                            <option value="بجاية">بجابة</option>
+                                                                            <option value="البليدة">البليدة</option>
+                                                                            <option value="البويرة">البويرة</option>
+                                                                            <option value="تبسة">تبسة</option>
+                                                                            <option value="تلمسان">تلمسان</option>
+                                                                            <option value="تيارت">تيارت</option>
+                                                                            <option value="تيزي وزو">تيزي وزو</option>
+                                                                            <option value="الجزائر">الجزائر</option>
+                                                                            <option value="جيجل">جيجل</option>
+                                                                            <option value="سطيف">سطيف</option>
+                                                                            <option value="سعيدة">سعيدة</option>
+                                                                            <option value="سكيكدة">سكيكدة</option>
+                                                                            <option value="سيدي بلعباس">سيدي بلعباس</option>
+                                                                            <option value="عنابة">عنابة</option>
+                                                                            <option value="قالمة">قالمة</option>
+                                                                            <option value="قسنطينة">قسنطينة</option>
+                                                                            <option value="المدية">المدية</option>
+                                                                            <option value="مستغانم">مستغانم</option>
+                                                                            <option value="المسيلة">المسيلة</option>
+                                                                            <option value="معسكر">معسكر</option>
+                                                                            <option value="وهران">وهران</option>
+                                                                            <option value="برج بوعريريج">برج بوعريريج</option>
+                                                                            <option value="بومرداس">بومرداس</option>
+                                                                            <option value="الطارف">الطارف</option>
+                                                                            <option value="تيسمسيلت">تيسمسيلت</option>
+                                                                            <option value="خنشلة">خنشلة</option>
+                                                                            <option value="سوق أهراس">سوق أهراس</option>
+                                                                            <option value="تيبازة">تيبازة</option>
+                                                                            <option value="ميلة">ميلة</option>
+                                                                            <option value="عين الدفلى">عين الدفلى</option>
+                                                                            <option value="عين تيمشنت">عين تيمشنت</option>
+                                                                            <option value="غليزان">غليزان</option>
+                                                                        </select>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="row">
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_need"></label>
+                                                                        <select name="quantity[]" class="form-select" data-error="Please specify your need." required>
+                                                                            <option disabled selected>الكمية *</option>
+                                                                            <option value="1">1</option>
+                                                                            <option value="2">2</option>
+                                                                            <option value="3">3</option>
+                                                                            <option value="4">4</option>
+                                                                            <option value="5">5</option>
+                                                                            <option value="6">6</option>
+                                                                            <option value="7">7</option>
+                                                                            <option value="8">8</option>
+                                                                            <option value="9">9</option>
+                                                                            <option value="10">10</option>
+                                                                        </select>
+                                                                        <div class="px-1 col-3">
+                                                                            <input type="hidden" step="any" class="form-control rounded-0 text-end" value="2000" name="unit_price[]">
+                                                                        </div>
+                                                                        <div class="px-1 col-3">
+                                                                            <input type="hidden" class="form-control rounded-0 text-end" value="0" readonly name="item_total[]">
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="col">
+                                                                    <div class="list-group-item text-cairo-p">
+                                                                        <label for="form_need"></label>
+                                                                        <select id="tax_perc" name="delivery" class="form-select" data-error="Please specify your need." required>
+                                                                            <option disabled selected>مكان التوصيل *</option>
+                                                                            <option value="400">التوصيل للمكتب-400دج</option>
+                                                                            <option value="700">التوصيل للمنزل-700دج</option>
+                                                                        </select>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="container pt-4">
+                                                                    <div class=" pb-3"><label class="">إختر اللون :</label></div>
+                                                                    <div class="row justify-content-center flex-row-reverse">
+                                                                      <div class="col-2 btn-group " role="group" aria-label="Basic radio button group" style="width: 5rem;">
+                                                                        <input type="radio" class="btn-check" name="btnradio" id="btnradio1" autocomplete="off" checked>
+                                                                        <label class="btn btn-outline-primary" for="btnradio1">أزرق</label>
+                                                                      </div>
+                                                                      <div class="col-2 btn-group " role="group" aria-label="Basic radio button group" style="width: 5rem;">
+                                                                        <input type="radio" class="btn-check" name="btnradio" id="btnradio2" autocomplete="off" checked>
+                                                                        <label class="btn btn-outline-warning" for="btnradio2">أصفر</label>
+                                                                      </div>
+                                                                      <div class="col-2 btn-group " role="group" aria-label="Basic radio button group" style="width: 5rem;">
+                                                                        <input type="radio" class="btn-check" name="btnradio" id="btnradio3" autocomplete="off" checked>
+                                                                        <label class="btn btn-outline-danger" for="btnradio3">أحمر</label>
+                                                                      </div>
+                                                                      <div class="col-2 btn-group " role="group" aria-label="Basic radio button group" style="width: 5rem;">
+                                                                        <input type="radio" class="btn-check" name="btnradio" id="btnradio4" autocomplete="off" checked>
+                                                                        <label class="btn btn-outline-dark" for="btnradio4">أسود</label>
+                                                                      </div>
+                                                                    </div>
+                                                                  </div>
+                                                                  <br>
+                                                                </div>
+                                                                <br>
+                                                                <br>
+                                                            <div class="list-group-item">
+                                                                <div class="list-group-item">
+                                                                    <div class="d-grid gap-2 col-12">   
+                                                                        <input type="submit" class="btn btn-primary btn-send pt-2 btn-block text-cairo-t"value="إرسال الطلب">
+                                                                    </div><br>
+                                                                </div>
+                                                            </div>
+                                                            </div>
+                                                        </div>
+                                                            <hr><label class="text-cairo-t d-flex justify-content-start"><b><i class="bi bi-cart-check px-2 h3"></i>&nbsp; تفاصيل الطلب :</b></label>
+                                                            <br>
+                                                            <div class="list-group rounded-0 " id="total_summary">
+                                                                <div class="list-group-item">
+                                                                    <div class="d-flex">
+                                                                        <div class="col-auto pe-5 text-cairo-t">سعر المنتج :</div>
+                                                                        <div class="col-3 text-start fw-bold" id="sub_total">0</div>&nbsp;<b class="text-cairo-t">دج</b>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="list-group-item">
+                                                                    <div class="d-flex ">
+                                                                        <div class="col-auto pe-4 text-cairo-t">سعر التوصيل :&nbsp;&nbsp;</div>
+                                                                        <div class="col-3 text-start fw-bold" id="tax_amount">0</a></div>&nbsp;<b class="text-cairo-t">دج</b>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="list-group-item">
+                                                                    <div class="d-flex">
+                                                                        <div class="col-auto pe-4 text-cairo-t">المبلغ الاجمالي :</div>
+                                                                        <div class="col-3 text-start fw-bold" id="total">0</div>&nbsp;<b class="text-cairo-t">دج</b>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </form>
+                                            </div>
+                                        </div>
+                                    </div>
+                                  </div>
+                                  <!-- button-->
+                                <div class="text-center text-cairo-p"><a class="btn btn-outline-dark mt-auto" href="#" data-bs-toggle="modal" data-bs-target="#modal">قدم الطلب</a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <!-- Sale badge-->
+                            <div class="badge bg-primary text-white position-absolute text-cairo-p" style="top: 0.5rem; right: 0.5rem">تخفيض</div>
+                            <!-- Product image-->
+                            <img class="card-img-top mt-2" src="img/Kids-Games-2.jpg" alt="..." />
+                            <!-- Product details-->
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <!-- Product name-->
+                                    <h5 class="fw-bolder text-cairo-t">سيارة</h5>
+                                    <!-- Product reviews-->
+                                    <div class="d-flex justify-content-center small text-warning mb-2">
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star"></div>
+                                    </div>
+                                    <!-- Product price-->
+                                    <div class="fs-5 fw-bolder">7.500 دج
+                                        <span class="text-muted text-decoration-line-through">9.200 دج</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Product actions-->
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="text-center text-cairo-p"><a class="btn btn-outline-dark mt-auto" href="#">قدم الطلب</a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <!-- Sale badge-->
+                            <div class="badge bg-primary text-white position-absolute text-cairo-p" style="top: 0.5rem; right: 0.5rem">تخفيض</div>
+                            <!-- Product image-->
+                            <img class="card-img-top mt-2" src="img/Kids-Games-3.jpg" alt="..." />
+                            <!-- Product details-->
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <!-- Product name-->
+                                    <h5 class="fw-bolder text-cairo-t">مسدس الفقعات</h5>
+                                    <!-- Product reviews-->
+                                    <div class="d-flex justify-content-center small text-warning mb-2">
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star"></div>
+                                    </div>
+                                    <!-- Product price-->
+                                    <div class="fs-5 fw-bolder">3.200 دج
+                                        <span class="text-muted text-decoration-line-through">4.500 دج</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Product actions-->
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="text-center text-cairo-p"><a class="btn btn-outline-dark mt-auto" href="#">قدم الطلب</a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <!-- Product image-->
+                            <img class="card-img-top mt-2" src="img/Kids-Games-4.jpg" alt="..." />
+                            <!-- Product details-->
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <!-- Product name-->
+                                    <h5 class="fw-bolder text-cairo-t">دراجة</h5>
+                                    <!-- Product reviews-->
+                                    <div class="d-flex justify-content-center small text-warning mb-2">
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star"></div>
+                                        <div class="bi-star"></div>
+                                    </div>
+                                    <!-- Product price-->
+                                    <div class="fs-5 fw-bolder">12.500 دج
+                                        <span class="text-muted text-decoration-line-through"></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Product actions-->
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="text-center text-cairo-p"><a class="btn btn-outline-dark mt-auto" href="#">قدم الطلب</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div><hr>
+        </section>
+
+        <!-- Section kitchen-tools -->
+        <section class="py-3" id="kitchen-tools">
+            <div class="container">
+                <h2 class="text-center mb-3 text-cairo-t pb-1 mt-3"> مستلزمات المطبخ</h2>
+                <hr class="divider"/>
+            <div class="container px-4 px-lg-5 mt-5">
+                <div class="row gx-4 gx-lg-5 row-cols-1 row-cols-md-2 row-cols-xl-4 justify-content-center">
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <!-- Product image-->
+                            <img class="card-img-top mt-0 p-3" src="img/kitchen-tools-1.png" alt="..." />
+                            <!-- Product details-->
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <!-- Product name-->
+                                    <h5 class="fw-bolder text-cairo-t">مقلات</h5>
+                                    <!-- Product reviews-->
+                                    <div class="d-flex justify-content-center small text-warning mb-2">
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star"></div>
+                                        <div class="bi-star"></div>
+                                    </div>
+                                    <!-- Product price-->
+                                    <div class="fs-5 fw-bolder">2.000 دج
+                                        <span class="text-muted text-decoration-line-through"></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Product actions-->
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="text-center text-cairo-p"><a class="btn btn-outline-dark mt-auto" href="#">قدم الطلب</a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <!-- Sale badge-->
+                            <div class="badge bg-primary text-white position-absolute text-cairo-p" style="top: 0.5rem; right: 0.5rem">تخفيض</div>
+                            <!-- Product image-->
+                            <img class="card-img-top mt-0 p-3" src="img/kitchen-tools-2.png" alt="..." />
+                            <!-- Product details-->
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <!-- Product name-->
+                                    <h5 class="fw-bolder text-cairo-t">قدر الضغط</h5>
+                                    <!-- Product reviews-->
+                                    <div class="d-flex justify-content-center small text-warning mb-2">
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star"></div>
+                                    </div>
+                                    <!-- Product price-->
+                                    <div class="fs-5 fw-bolder">7.500 دج
+                                        <span class="text-muted text-decoration-line-through">9.200 دج</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Product actions-->
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="text-center text-cairo-p"><a class="btn btn-outline-dark mt-auto" href="#">قدم الطلب</a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <!-- Sale badge-->
+                            <div class="badge bg-primary text-white position-absolute text-cairo-p" style="top: 0.5rem; right: 0.5rem">تخفيض</div>
+                            <!-- Product image-->
+                            <img class="card-img-top mt-2 mb-3 p-3" src="img/kitchen-tools-3.png" alt="..." />
+                            <!-- Product details-->
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <!-- Product name-->
+                                    <h5 class="fw-bolder text-cairo-t">رحاية السكين</h5>
+                                    <!-- Product reviews-->
+                                    <div class="d-flex justify-content-center small text-warning mb-2">
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star"></div>
+                                    </div>
+                                    <!-- Product price-->
+                                    <div class="fs-5 fw-bolder">1.200 دج
+                                        <span class="text-muted text-decoration-line-through">2.500 دج</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Product actions-->
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="text-center text-cairo-p"><a class="btn btn-outline-dark mt-auto" href="#">قدم الطلب</a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <!-- Product image-->
+                            <img class="card-img-top mt-0 mb-1 p-3" src="img/kitchen-tools-4.png" alt="..." />
+                            <!-- Product details-->
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <!-- Product name-->
+                                    <h5 class="fw-bolder text-cairo-t">ماسك الخضر</h5>
+                                    <!-- Product reviews-->
+                                    <div class="d-flex justify-content-center small text-warning mb-2">
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star"></div>
+                                        <div class="bi-star"></div>
+                                    </div>
+                                    <!-- Product price-->
+                                    <div class="fs-5 fw-bolder">1.500 دج
+                                        <span class="text-muted text-decoration-line-through"></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Product actions-->
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="text-center text-cairo-p"><a class="btn btn-outline-dark mt-auto" href="#">قدم الطلب</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div><hr>
+        </section>
+
+        <!-- Section bag -->
+        <section class="py-3" id="bag">
+            <div class="container">
+                <h2 class="text-center mb-3 text-cairo-t pb-1 mt-3">حقـائب مختلفة</h2>
+                <hr class="divider"/>
+            <div class="container px-4 px-lg-5 mt-5">
+                <div class="row gx-4 gx-lg-5 row-cols-1 row-cols-md-2 row-cols-xl-4 justify-content-center">
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <!-- Product image-->
+                            <img class="card-img-top mt-2" src="img/bag-1.jpg" alt="..." />
+                            <!-- Product details-->
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <!-- Product name-->
+                                    <h5 class="fw-bolder text-cairo-t">حقيبة ظهر</h5>
+                                    <!-- Product reviews-->
+                                    <div class="d-flex justify-content-center small text-warning mb-2">
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star"></div>
+                                        <div class="bi-star"></div>
+                                    </div>
+                                    <!-- Product price-->
+                                    <div class="fs-5 fw-bolder">5.000 دج
+                                        <span class="text-muted text-decoration-line-through"></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Product actions-->
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="text-center text-cairo-p"><a class="btn btn-outline-dark mt-auto" href="#">قدم الطلب</a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <!-- Sale badge-->
+                            <div class="badge bg-primary text-white position-absolute text-cairo-p" style="top: 0.5rem; right: 0.5rem">تخفيض</div>
+                            <!-- Product image-->
+                            <img class="card-img-top mt-2" src="img/bag-2.jpg" alt="..." />
+                            <!-- Product details-->
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <!-- Product name-->
+                                    <h5 class="fw-bolder text-cairo-t">حقيبة تخييم</h5>
+                                    <!-- Product reviews-->
+                                    <div class="d-flex justify-content-center small text-warning mb-2">
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star"></div>
+                                    </div>
+                                    <!-- Product price-->
+                                    <div class="fs-5 fw-bolder">7.500 دج
+                                        <span class="text-muted text-decoration-line-through">9.200 دج</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Product actions-->
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="text-center text-cairo-p"><a class="btn btn-outline-dark mt-auto" href="#">قدم الطلب</a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <!-- Sale badge-->
+                            <div class="badge bg-primary text-white position-absolute text-cairo-p" style="top: 0.5rem; right: 0.5rem">تخفيض</div>
+                            <!-- Product image-->
+                            <img class="card-img-top mt-2" src="img/bag-3.jpg" alt="..." />
+                            <!-- Product details-->
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <!-- Product name-->
+                                    <h5 class="fw-bolder text-cairo-t">حقيبة مدرسية</h5>
+                                    <!-- Product reviews-->
+                                    <div class="d-flex justify-content-center small text-warning mb-2">
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star"></div>
+                                    </div>
+                                    <!-- Product price-->
+                                    <div class="fs-5 fw-bolder">2.200 دج
+                                        <span class="text-muted text-decoration-line-through">3.500 دج</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Product actions-->
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="text-center text-cairo-p"><a class="btn btn-outline-dark mt-auto" href="#">قدم الطلب</a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <!-- Product image-->
+                            <img class="card-img-top mt-2" src="img/bag-4.jpg" alt="..." />
+                            <!-- Product details-->
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <!-- Product name-->
+                                    <h5 class="fw-bolder text-cairo-t">حقيبة رضيع</h5>
+                                    <!-- Product reviews-->
+                                    <div class="d-flex justify-content-center small text-warning mb-2">
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star"></div>
+                                        <div class="bi-star"></div>
+                                    </div>
+                                    <!-- Product price-->
+                                    <div class="fs-5 fw-bolder">6.500 دج
+                                        <span class="text-muted text-decoration-line-through"></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Product actions-->
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="text-center text-cairo-p"><a class="btn btn-outline-dark mt-auto" href="#">قدم الطلب</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Footer-->
+        <footer class="bg-dark text-white pt-5 pb-4">
+
+            <div class="container ">
+        
+                <div class="row text-center text-lg-end">
+        
+                    <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3 text-cairo-p" id="products-store">
+                        <h5 class="text-uppercase mb-4 font-weight-bold text-primary text-cairo-t"><i class="bi bi-shop text-light">&nbsp;&nbsp;</i>متجر المنتجات</h5>
+                        <p>متجر متخصص في بيع المنتجات بالتوصيل والدفع عند الاستلام .</p>
+                        
+                    </div>
+        
+                    <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3 text-cairo-p">
+                        <h5 class="text-uppercase mb-4 font-weight-bold text-primary text-cairo-t">أصناف المنتجات</h5>
+                    <p>
+                        <a href="#" class="text-white" style="text-decoration: none;"> هواتف و أكسسوارات</a>
+                    </p>
+                    <p>
+                        <a href="#" class="text-white" style="text-decoration: none;"> ألعاب الاطفال</a>
+                    </p>
+                    <p>
+                        <a href="#" class="text-white" style="text-decoration: none;"> مستلزمات المطبخ</a>
+                    </p>
+                    <p>
+                        <a href="#" class="text-white" style="text-decoration: none;"> حقـائب مختلفة</a>
+                    </p>
+        
+                    </div>
+        
+                    <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3  text-cairo-p">
+                        <h5 class="text-uppercase mb-4 font-weight-bold text-primary text-cairo-t">روابط سريعة</h5>
+                    <p>
+                        <a href="#" class="text-white" style="text-decoration: none;"> سياسة و خصوصية</a>
+                    </p>
+                    <p>
+                        <a href="#" class="text-white" style="text-decoration: none;"> سياسة الارجاع</a>
+                    </p>
+                    <p>
+                        <a href="#" class="text-white" style="text-decoration: none;">أسعار الشحن</a>
+                    </p>
+                    <p>
+                        <a href="#" class="text-white" style="text-decoration: none;"> إتصل بنا</a>
+                    </p>
+                    </div>
+        
+                    <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3 text-cairo-p" id="contact">
+                        <h5 class="text-uppercase mb-4 font-weight-bold text-primary text-cairo-t">معلومات الاتصال</h5>
+                        <p>
+                            <i class="fas fa-home ms-3"></i>الجزائر العاصمة, رقم 2333
+                        </p>
+                        <p>
+                            <i class="fas fa-envelope ms-3"></i>Products-store@gmail.com
+                        </p>
+                        <p>
+                            <i class="fas fa-phone ms-3"></i>213-0550123456+
+                        </p>
+                        <p>
+                            <i class="fas fa-print ms-3"></i>213-02123456+
+                        </p>
+                    </div>
+                    
+                </div>
+        
+                <hr class="mb-4">
+        
+                <div class="row ">        
+                    <div class="col-md-6">
+                        <div class="">
+                            <ul class="list-unstyled list-inline text-center ms-5">
+                                <li class="list-inline-item">
+                                    <a href="#" class="btn-floating btn-sm text-white" style="font-size: 23px;"><i class="fab fa-facebook"></i></a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="#" class="btn-floating btn-sm text-white" style="font-size: 23px;"><i class="fab fa-twitter"></i></a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="#" class="btn-floating btn-sm text-white" style="font-size: 23px;"><i class="fab fa-tiktok"></i></a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="#" class="btn-floating btn-sm text-white" style="font-size: 23px;"><i class="fab fa-instagram"></i></a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="#" class="btn-floating btn-sm text-white me-2" style="font-size: 23px;"><i class="fab fa-youtube"></i></a>
+                                </li>
+                            </ul>
+                            
+                        </div>
+                        
+                    </div>
+
+                    <div class="col-md-6 text-cairo-p text-center">
+                        <p> مطور الموقع : Copyright ©2024 /
+                            <a href="#" style="text-decoration: none;">
+                                <strong class="text-primary">Techshopdz</strong>
+                            </a></p>
+                        
+                    </div>
+                    
+                </div>
+        
+            </div>
+            
+        </footer>
+
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+        <script >
+
+            $(document).ready(function(){
+            
+            // Calculating Item Total Price
+            $('[name="quantity[]"], [name="unit_price[]"]').on('input, change', function(){
+                var qty = $(this).closest('.list-group-item').find('[name="quantity[]"]').val()
+                var price = $(this).closest('.list-group-item').find('[name="unit_price[]"]').val()
+                qty = qty > 0 ? qty : 0 ;
+                price = price > 0 ? price : 0 ;
+                var total = qty * price;
+                $(this).closest('.list-group-item').find('[name="item_total[]"]').val(total)
+                sub_total()
+            })
+            
+            // Calculating Sub Total
+            function sub_total(){
+                var sub_total = 0
+                $('[name="item_total[]"]').each(function(){
+                    sub_total += parseFloat($(this).val())
+                })
+                $('#sub_total').text(sub_total.toFixed())
+                calc_total()
+            }
+            
+            $('[name="quantity[]"]').trigger('change')
+            
+            // calculating discount amount from percentage
+            $('#tax_perc').on('change', function(){
+                var perc = $(this).val()
+                    perc = perc > 0 ? perc : 0;
+            
+                var sub_total =  $('#sub_total').text()
+                
+                var tax = parseFloat(perc);
+                $('#tax_amount').text(tax.toFixed())
+                calc_total()
+               
+            })
+            
+            // calculate Grand Total
+            function calc_total(){
+                var sub_total =  $('#sub_total').text()
+                var tax =  $('#tax_amount').text()
+            
+                var total = parseFloat(sub_total) + parseFloat(tax)
+                $('#total').text(total.toFixed())
+            }
+            })
+            
+            
+        </script>
+        
+    </body>
+</html>
